@@ -22,7 +22,7 @@ jobs:
       fail-fast: false
       matrix:
         project: ["c", "cmake", "haskell"] # coq takes a very long time and times out at 6 hours...
-        os: ["ubuntu-latest", macos-latest]
+        os: ["ubuntu-latest", macos-15-intel]
         channel: ["nixos-25.05", "nixpkgs-unstable"]
     runs-on: ${{ matrix.os }}
     permissions:
